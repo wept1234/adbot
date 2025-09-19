@@ -19,16 +19,6 @@ YOUR_API_HASH
 ```
 **Format:** One phone number per line, include country code with +
 
-## File Structure
-```
-telegram_bot/
-├── telegram_bot.py
-├── config.py
-├── api_credentials.txt
-├── phone_numbers.txt
-└── setup_instructions.md
-```
-
 ## Installation
 
 1. Install required package:
@@ -51,5 +41,6 @@ Edit `config.py` to change:
 - `CHANNEL_COOLDOWN_MINUTES`: Time between forwards
 
 ## First Run
+
 
 The bot will ask for verification codes for each phone number (and maybe 2FA passwords). Enter them when prompted.
